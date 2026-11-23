@@ -196,9 +196,101 @@ def build_portal_data():
     # Group by date
     oct10_slugs = [a["slug"] for a in ARTICLES if a.get("date") == "2026-10-10"]
     editions_dict = {
+        "2026-11-24": {
+            "dateStr": "Tuesday November 24 2026",
+            "editionLabel": "2026年11月24日 (火) 号 【本日・最新・全12記事】",
+            "tagline": "特集：NvidiaフアンCEO電撃復帰・AIがチェスを制した先の希望・豪州大学財政と留学生論争・植物性ランチで1500万トン削減・スーパーマリオとルネサンス美術",
+            "topLeadSlug": "jensen-huang-reinstated-nvidia-ceo",
+            "subLeadSlugs": [
+                "ai-conquered-chess-human-hope",
+                "australia-university-funding-crisis-students",
+                "australia-plant-based-lunches-emissions"
+            ],
+            "leftDispatches": [
+                "mass-tech-outages-cyber-resilience",
+                "australia-secret-defence-bill-criticism",
+                "warming-winters-threaten-cranberry-harvest",
+                "ultra-processed-food-five-day-experiment"
+            ],
+            "rightDigestSlugs": [
+                "smart-car-tracking-abuse-warning",
+                "victoria-election-young-voters-wildcard",
+                "super-mario-explains-renaissance-art",
+                "uk-confirmed-2035-womens-world-cup-host"
+            ]
+        },
+        "2026-11-23": {
+            "dateStr": "Monday November 23 2026",
+            "editionLabel": "2026年11月23日 (月) 号 【全12記事・アーカイブ】",
+            "tagline": "特集：COP31決裂で国連気候サミット改革論・ロシア宇宙核兵器報道に独が危機感・ICJジェノサイド新先例・AI玩具販売停止要請・脳の10%神話の真相",
+            "topLeadSlug": "cop31-failure-un-climate-reform",
+            "subLeadSlugs": [
+                "russia-space-nuclear-german-intelligence",
+                "icj-myanmar-genocide-legal-precedent",
+                "child-safety-ai-toys-amazon-ebay"
+            ],
+            "leftDispatches": [
+                "madagascar-rare-frog-gold-mining",
+                "brain-ten-percent-myth-debunked",
+                "chamonix-lac-blanc-tourist-limits",
+                "nyc-ebike-fare-cap-mamdani"
+            ],
+            "rightDigestSlugs": [
+                "bbc-tv-licence-fee-decline-report",
+                "gaza-students-ireland-visa-victory",
+                "theaster-gates-american-porcelain-factory",
+                "spielberg-pta-western-film-project"
+            ]
+        },
+        "2026-11-22": {
+            "dateStr": "Sunday November 22 2026",
+            "editionLabel": "2026年11月22日 (日) 号 【全12記事・アーカイブ】",
+            "tagline": "特集：韓国教育相がAI不正試験問題で辞任・数学者ケン・オノのAI時代論・赤十字が自律兵器規制に警鐘・米留学生激減・トルストイを流行らせたサッカー選手",
+            "topLeadSlug": "south-korea-minister-ai-exam-scandal",
+            "subLeadSlugs": [
+                "ken-ono-mathematics-age-of-ai",
+                "red-cross-autonomous-weapons-warning",
+                "us-immigration-crackdown-international-students"
+            ],
+            "leftDispatches": [
+                "lewis-pugh-strait-of-hormuz-swim",
+                "explaining-psychosomatic-illnesses-science",
+                "uk-eu-food-trade-alignment-deal",
+                "uk-offshore-tax-havens-one-trillion"
+            ],
+            "rightDigestSlugs": [
+                "black-friday-ai-scam-storefronts",
+                "berlin-kraftwerk-military-ai-outrage",
+                "footballer-booktuber-tolstoy-bestseller",
+                "alcaraz-first-atp-finals-title"
+            ]
+        },
+        "2026-11-21": {
+            "dateStr": "Saturday November 21 2026",
+            "editionLabel": "2026年11月21日 (土) 号 【全12記事・アーカイブ】",
+            "tagline": "特集：Claude活用でリーマン予想証明を外部検証・国連自律型兵器交渉が決裂・COP31化石燃料対立と中国電化宣言・アラスカ交雑カニ・GTA VI初日38億ドル",
+            "topLeadSlug": "claude-riemann-math-verification",
+            "subLeadSlugs": [
+                "un-autonomous-weapons-talks-collapse",
+                "cop31-saudi-fossil-fuel-showdown",
+                "china-low-carbon-electrification-pledge"
+            ],
+            "leftDispatches": [
+                "alaska-bering-sea-hybrid-crabs",
+                "robotic-hands-future-of-humanity",
+                "ai-companion-breakup-trauma",
+                "rohingya-survivors-myanmar-stories"
+            ],
+            "rightDigestSlugs": [
+                "coreweave-debt-ai-cloud-boom",
+                "ebola-outbreak-congo-lessons",
+                "philippe-parreno-sydney-desert-art",
+                "gta-vi-record-first-day-sales"
+            ]
+        },
         "2026-11-20": {
             "dateStr": "Friday November 20 2026",
-            "editionLabel": "2026年11月20日 (金) 号 【本日・最新・全12記事】",
+            "editionLabel": "2026年11月20日 (金) 号 【全12記事・アーカイブ】",
             "tagline": "特集：ICJロヒンギャ・ジェノサイド認定・米中露平和宣言の盲点・IEAデータセンター排出70%増警告・重力通信実験・アンソロピック1.3兆ドルIPO",
             "topLeadSlug": "genocide-rohingya-international-court-of-justice-ruling-myanmar",
             "subLeadSlugs": [
