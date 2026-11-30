@@ -78,9 +78,147 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-11-30": {
+        "dateStr": "Monday November 30 2026",
+        "editionLabel": "2026年11月30日 (月) 号 【本日・最新・全12記事】",
+        "tagline": "特集：英5歳からのデジタル教育改革・スペイン右派勝利の欧州衝撃・マカオ民主派実刑・SNSアルゴリズムと若者の主体性・世界チェス選手権第5局",
+        "topLeadSlug": "england-five-year-olds-digital-skills-curriculum",
+        "subLeadSlugs": [
+            "spain-right-triumph-shockwaves-europe",
+            "macau-jails-pro-democracy-figure-au-kam-san",
+            "chile-arrests-runners-giant-of-tarapaca"
+        ],
+        "leftDispatches": [
+            "social-media-algorithms-youth-agency",
+            "jess-wilson-sworn-in-victoria-premier",
+            "snowy-hydro-expansion-cost-blowout-inquiry",
+            "ukraine-trains-running-under-drone-threat"
+        ],
+        "rightDigestSlugs": [
+            "uk-electricity-pricing-big-bang-reform",
+            "social-animals-nature-editorial-lesson",
+            "reviving-dying-craft-bucket-making-australia",
+            "sindarov-draws-first-blood-world-chess-game-5"
+        ]
+    },
+    "2026-11-29": {
+        "dateStr": "Sunday November 29 2026",
+        "editionLabel": "2026年11月29日 (日) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：欧州ESA初の有人宇宙計画・スペイン総選挙で政権交代・ドゥテルテ前比大統領ICC公判・米地銀破綻・英小6テストに「話す力（Oracy）」導入",
+        "topLeadSlug": "europe-esa-first-human-space-programme",
+        "subLeadSlugs": [
+            "spain-rightwing-majority-ends-sanchez-era",
+            "rodrigo-duterte-icc-trial-begins",
+            "us-regulators-seize-united-fidelity-bank"
+        ],
+        "leftDispatches": [
+            "mathematicians-grapple-meaning-ai-proofs",
+            "margaret-atwood-pelee-island-bird-tower",
+            "england-adds-oracy-to-year-6-tests",
+            "uk-blue-planet-fund-attenborough-cut"
+        ],
+        "rightDigestSlugs": [
+            "nigeria-documentaries-empower-teenage-brides",
+            "help-neets-counter-shrinking-population",
+            "crisis-of-relational-intelligence-books",
+            "sawe-sub-two-hour-london-marathon-award"
+        ]
+    },
+    "2026-11-28": {
+        "dateStr": "Saturday November 28 2026",
+        "editionLabel": "2026年11月28日 (土) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：台湾民進党が10年来最高の結果・AI暗号解読の衝撃警告・エルニーニョで南米大洪水・英DWPサイバー攻撃・アガサ・クリスティ不朽の魅力",
+        "topLeadSlug": "taiwan-dpp-best-election-result-decade",
+        "subLeadSlugs": [
+            "ai-labs-encryption-breakthrough-warnings",
+            "el-nino-floods-peru-ecuador-rivers",
+            "argentina-fails-block-falklands-oil-drilling"
+        ],
+        "leftDispatches": [
+            "uk-dwp-confirms-cyber-attack-systems",
+            "sainsburys-facial-recognition-error-ban",
+            "ai-bots-disrupt-uk-restaurant-bookings",
+            "uk-immigration-rules-minor-offences-bar"
+        ],
+        "rightDigestSlugs": [
+            "science-of-surviving-lightning-strike",
+            "heatwaves-drought-stunt-uk-brussels-sprouts",
+            "agatha-christie-modern-enduring-appeal",
+            "marc-marquez-ends-motogp-career-valencia"
+        ]
+    },
+    "2026-11-27": {
+        "dateStr": "Friday November 27 2026",
+        "editionLabel": "2026年11月27日 (金) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：SpaceX宇宙データセンター承認に天文学者が懸念・除草剤とがん研究・カナダ最高裁の宗教シンボル判決・ベルギーGoogle建設停止・英学校で読書時間義務化",
+        "topLeadSlug": "astronomers-alarmed-spacex-space-datacenters",
+        "subLeadSlugs": [
+            "three-studies-link-glyphosate-to-cancer",
+            "canada-top-court-quebec-religious-symbols",
+            "belgium-halts-google-datacentre-permits"
+        ],
+        "leftDispatches": [
+            "uk-labour-backs-anti-slapp-press-bill",
+            "new-zealand-election-coalition-results",
+            "england-schools-reading-for-pleasure-time",
+            "york-lab-houses-indoor-air-quality"
+        ],
+        "rightDigestSlugs": [
+            "australia-500-year-king-jarrah-tree-cut",
+            "retailers-ai-shopping-bots-liability",
+            "metaphor-zoo-animals-in-language-review",
+            "ecojustice-play-wins-shakespeares-globe-prize"
+        ]
+    },
+    "2026-11-26": {
+        "dateStr": "Thursday November 26 2026",
+        "editionLabel": "2026年11月26日 (木) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：世界の河川・湖の水位が急低下・英法廷での未申告AI利用問題・過密住宅と学力格差・英ストーカー新法・ボブ・ディラン85歳の熱唱",
+        "topLeadSlug": "global-rivers-lakes-water-levels-fall",
+        "subLeadSlugs": [
+            "uk-courts-undisclosed-ai-use-2026",
+            "overcrowded-homes-lower-gcse-results",
+            "us-senate-bill-clean-water-protections"
+        ],
+        "leftDispatches": [
+            "england-wales-new-stalking-offence",
+            "uk-eu-reset-treaties-published",
+            "uk-homeowners-mortgage-payment-jump",
+            "nhs-hospitals-england-flu-surge"
+        ],
+        "rightDigestSlugs": [
+            "britain-contraceptive-pill-usage-decline",
+            "oxford-museum-displays-gaidinliu-belongings",
+            "theatres-bringing-audiences-on-stage",
+            "bob-dylan-at-85-uk-tour-review"
+        ]
+    },
+    "2026-11-25": {
+        "dateStr": "Wednesday November 25 2026",
+        "editionLabel": "2026年11月25日 (水) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：NASA小惑星衝突後の近接画像・中国初の外国人宇宙飛行士・データセンターが招くアマゾン違法採掘・NY家賃凍結訴訟で市長勝訴・GTA VIとクラシック音楽",
+        "topLeadSlug": "nasa-dart-dimorphos-asteroid-closeup",
+        "subLeadSlugs": [
+            "china-sends-first-pakistani-astronaut",
+            "amazon-illegal-tin-mining-datacentres",
+            "nyc-judge-upholds-mamdani-rent-freeze"
+        ],
+        "leftDispatches": [
+            "us-inflation-climbs-energy-prices",
+            "ai-mathematics-pride-before-fall",
+            "drone-superpowers-ghost-strikes-civilians",
+            "malawi-hospitals-severe-medicine-shortage"
+        ],
+        "rightDigestSlugs": [
+            "added-caffeine-products-health-risks",
+            "oat-sales-soar-natures-ozempic",
+            "gta-vi-classical-music-yuja-wang",
+            "in-waves-animated-film-review"
+        ]
+    },
     "2026-11-24": {
         "dateStr": "Tuesday November 24 2026",
-        "editionLabel": "2026年11月24日 (火) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年11月24日 (火) 号 【全12記事・アーカイブ】",
         "tagline": "特集：NvidiaフアンCEO電撃復帰・AIがチェスを制した先の希望・豪州大学財政と留学生論争・植物性ランチで1500万トン削減・スーパーマリオとルネサンス美術",
         "topLeadSlug": "jensen-huang-reinstated-nvidia-ceo",
         "subLeadSlugs": [
