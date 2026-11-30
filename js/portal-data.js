@@ -1,5 +1,5 @@
 // THE ACADEMIC TIMES - Master Portal Data & Media Literacy Knowledge Base
-// Contains all 693 articles, daily editions, and high-school media literacy references.
+// Contains all 705 articles, daily editions, and high-school media literacy references.
 
 const MEDIA_RESOURCES = [
   {
@@ -10509,15 +10509,218 @@ const ARTICLES = [
     "source_url": "https://www.theguardian.com/sport/2026/nov/29/world-chess-championship-game-5-gukesh-sindarov-draw",
     "path": "entertainment/sindarov-draws-first-blood-world-chess-game-5/index.html",
     "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "anthropic-cracks-post-quantum-encryption",
+    "category": "science",
+    "category_label": "SCIENCE • AI & CYBERSECURITY",
+    "date": "2026-12-01",
+    "title": "Anthropic to Announce It Has Cracked Post-Quantum Encryption While Delaying Next AI Model Over Safety Risks",
+    "headline_ja": "米アンソロピック、耐量子暗号「ML-KEM」の解読法発見を公表へ――安全性懸念から次世代モデル開発も最低6週間延期",
+    "subhead": "Breakthrough against NIST-backed ML-KEM standard heightens alarm over the accelerating pace of artificial intelligence capabilities.",
+    "lead_snippet": "Anthropic is set to reveal a method for breaking post-quantum ML-KEM encryption while delaying its next AI model by at least six weeks to reduce safety threats.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "path": "science/anthropic-cracks-post-quantum-encryption/index.html",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "darwin-gas-giant-carcinogenic-pollutant",
+    "category": "environment",
+    "category_label": "ENVIRONMENT • POLLUTION & HEALTH",
+    "date": "2026-12-01",
+    "title": "Gas Giant Released Millions of Kilograms of Carcinogenic Benzene Near Darwin While Pollution Controls Were Off",
+    "headline_ja": "豪ダーウィン近郊のLNG施設で発がん性物質ベンゼンを数百万キロ未処理放出――浄化装置が7年間で半分以上停止と分析",
+    "subhead": "Analysis finds toxic-gas abatement equipment at Inpex’s Ichthys LNG plant was switched off more than half the time over seven years.",
+    "lead_snippet": "A Climate Integrity report says equipment designed to prevent benzene releases at Inpex’s Ichthys LNG plant near Darwin was turned off more than half the time over seven years.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
+    "path": "environment/darwin-gas-giant-carcinogenic-pollutant/index.html",
+    "image": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "england-gene-blood-test-mystery-cancers",
+    "category": "science",
+    "category_label": "SCIENCE • GENOMIC MEDICINE",
+    "date": "2026-12-01",
+    "title": "England Launches World-First National Genomic Blood Test Programme to Identify ‘Mystery’ Cancers",
+    "headline_ja": "イングランドNHS、原発不明がんを特定する遺伝子血液検査を全国導入――世界初の公的プログラムで年4,000人が対象",
+    "subhead": "NHS rolls out routine genomic liquid biopsy testing for around 4,000 patients a year with cancer of unknown primary.",
+    "lead_snippet": "England becomes the first country to offer routine genomic liquid biopsy blood tests under a national programme for patients with cancer of unknown primary.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+    "path": "science/england-gene-blood-test-mystery-cancers/index.html",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "japan-temples-shrines-copper-theft-surge",
+    "category": "world",
+    "category_label": "WORLD • JAPAN & ECONOMY",
+    "date": "2026-12-01",
+    "title": "Copper Thieves Target Japan’s Historic Temples and Shrines as Global Metal Prices Surge",
+    "headline_ja": "日本の寺社を狙う銅窃盗が急増、英紙が報道――再生エネ・EV需要による銅価格高騰が背景、栃木では屋根板1,000枚被害",
+    "subhead": "Booming demand from renewable energy and electric vehicles drives thefts of roofing panels and wiring from sacred sites.",
+    "lead_snippet": "Japan’s Shinto shrines and Buddhist temples are increasingly targeted by copper thieves as global prices soar on demand from green energy and EVs.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+    "path": "world/japan-temples-shrines-copper-theft-surge/index.html",
+    "image": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "australia-greens-back-eu-trade-deal",
+    "category": "world",
+    "category_label": "WORLD • TRADE & DIPLOMACY",
+    "date": "2026-12-01",
+    "title": "Australian Greens to Back Labor’s $10bn EU Free Trade Deal After Nearly a Decade of Negotiations",
+    "headline_ja": "豪緑の党、労働党政権の対EU自由貿易協定を支持へ――約10年の交渉を経て来年批准の見通し、輸出の98%が関税撤廃",
+    "subhead": "Senate backing clears path to ratify landmark agreement making 98% of Australia’s exports to the EU duty-free.",
+    "lead_snippet": "The Greens will back Labor’s $10bn-a-year EU free trade deal in the Senate, paving the way for ratification early next year after nearly a decade of talks.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+    "path": "world/australia-greens-back-eu-trade-deal/index.html",
+    "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "blanchett-winslet-mckellen-ai-deepfakes-action",
+    "category": "law",
+    "category_label": "LAW • AI & PERSONALITY RIGHTS",
+    "date": "2026-12-01",
+    "title": "Cate Blanchett, Kate Winslet and Ian McKellen Demand ‘Personality Rights’ Law Against Malicious AI Deepfakes",
+    "headline_ja": "ケイト・ブランシェット、ケイト・ウィンスレット、イアン・マッケランら著名俳優が公開書簡――悪質なAIディープフェイクに対抗する「人格権」法制化を要求",
+    "subhead": "Performers’ union Equity seeks copyright-style protection covering an individual’s voice, mannerisms, movements, and likeness.",
+    "lead_snippet": "Leading actors including Cate Blanchett, Kate Winslet, and Ian McKellen have signed an open letter urging the UK government to introduce personality rights against AI deepfakes.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+    "path": "law/blanchett-winslet-mckellen-ai-deepfakes-action/index.html",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "hawaiian-women-traditional-ocean-navigators",
+    "category": "environment",
+    "category_label": "ENVIRONMENT • INDIGENOUS KNOWLEDGE",
+    "date": "2026-12-01",
+    "title": "First Hawaiian Women Granted Sacred ‘Pwo’ Master Navigator Status in Historic Pacific Wayfinding Milestone",
+    "headline_ja": "ハワイ初の女性伝統航海士「プウォ」が4人誕生――羅針盤もGPSも使わず波と星と鳥で太平洋を渡る知恵を次世代へ",
+    "subhead": "Four female wayfinders achieve sacred Pacific navigation honour, steering double-hulled canoes solely by waves, sky, and seabirds.",
+    "lead_snippet": "Four women have become the first in Hawaii to receive the sacred pwo title of master traditional navigator, guiding Pacific voyages without compasses or GPS.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+    "path": "environment/hawaiian-women-traditional-ocean-navigators/index.html",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "teaching-english-japan-ninja-village-adulthood",
+    "category": "society",
+    "category_label": "SOCIETY • CROSS-CULTURAL LIFE",
+    "date": "2026-12-01",
+    "title": "A Job That Changed Me: How Teaching English in Japan’s Ninja Town Became a First Taste of Adulthood",
+    "headline_ja": "「忍者の里・伊賀での英語指導が私を変えた」――JETプログラムで来日した筆者が語る、カルチャーショックと再契約の決断",
+    "subhead": "Facing culture shock on the JET programme in Iga, choosing to renew a teaching contract opened a new chapter of personal growth.",
+    "lead_snippet": "A writer reflects on joining Japan’s JET programme to teach English in Iga, overcoming severe culture shock to make one of the best decisions of their life.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/a-job-that-changed-me-teaching-english-in-japan",
+    "path": "society/teaching-english-japan-ninja-village-adulthood/index.html",
+    "image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "doctor-elderly-patient-ageism-healthcare",
+    "category": "society",
+    "category_label": "SOCIETY • AGEING & MEDICAL ETHICS",
+    "date": "2026-12-01",
+    "title": "Oncologist Reflects on Ageism in Healthcare After a Patient’s Daughter Thanks Her for Not ‘Writing Off’ Her Mother",
+    "headline_ja": "「高齢だからと見捨てないでくれてありがとう」――患者の娘の言葉に衝撃を受けた腫瘍内科医が問う、長寿社会のエイジズム",
+    "subhead": "In a society obsessed with longevity, medical professionals must confront quiet biases that undervalue older patients’ lives.",
+    "lead_snippet": "Oncologist Ranjana Srivastava reflects on how a grateful family’s card exposed quiet ageism in healthcare within a society obsessed with longevity.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/commentisfree/2026/dec/01/daughters-revelation-stunned-me-elderly-patient-old-age-health",
+    "path": "society/doctor-elderly-patient-ageism-healthcare/index.html",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "uk-national-reading-movement-permanent",
+    "category": "society",
+    "category_label": "SOCIETY • LITERACY & EDUCATION",
+    "date": "2026-12-01",
+    "title": "UK Government to Turn National Year of Reading Into Permanent ‘National Reading Movement’",
+    "headline_ja": "英政府、「国民読書年」を恒久的な「国民読書運動」へ格上げ――子どもの読書離れと識字率低下に65万ポンドを追加拠出",
+    "subhead": "Ministers pledge £650,000 in extra funding to combat historically low levels of reading for pleasure among children.",
+    "lead_snippet": "The UK government plans to make the National Year of Reading a permanent National Reading Movement with £650,000 in additional funding to boost children’s literacy.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/books/2026/nov/30/uk-government-plans-to-make-national-year-of-reading-a-permanent-project",
+    "path": "society/uk-national-reading-movement-permanent/index.html",
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "old-acropolis-museum-reopens-athens-art",
+    "category": "culture",
+    "category_label": "CULTURE • HERITAGE & MUSEUMS",
+    "date": "2026-12-01",
+    "title": "Athens’ Old Acropolis Museum Reopens After €6.2m Makeover to Host ‘Dialogue Between Past and Present’",
+    "headline_ja": "アテネの「旧アクロポリス博物館」が約620万ユーロの改修を経て再オープン――古代遺物と現代アートの対話の場へ",
+    "subhead": "Once threatened with demolition, Greece’s first national museum begins a new chapter pairing contemporary art with ancient antiquities.",
+    "lead_snippet": "Following a €6.2m renovation, the historic Old Acropolis Museum in Athens has reopened to showcase contemporary art alongside ancient Greek heritage.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities",
+    "path": "culture/old-acropolis-museum-reopens-athens-art/index.html",
+    "image": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "sindarov-second-win-world-chess-game-6",
+    "category": "entertainment",
+    "category_label": "ENTERTAINMENT • WORLD CHESS",
+    "date": "2026-12-01",
+    "title": "Sindarov Seizes Commanding 4-2 Lead Over Defending Champion Gukesh in Dramatic World Chess Game 6",
+    "headline_ja": "世界チェス選手権第6局、ウズベキスタンのシンダロフが2連勝で4-2と大きくリード――大胆なルーク犠牲で王者グケシュを25手で撃破",
+    "subhead": "Uzbek challenger sacrifices a rook and declines a draw by repetition to defeat Gukesh in 25 moves in Geneva.",
+    "lead_snippet": "Javokhir Sindarov sacrificed a rook and refused a draw by repetition to beat defending world chess champion Gukesh Dommaraju in 25 moves for a 4-2 lead.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win",
+    "path": "entertainment/sindarov-second-win-world-chess-game-6/index.html",
+    "image": "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1000&auto=format&fit=crop&q=80"
   }
 ];
 
 const ALL_ARTICLES = ARTICLES;
 
 const EDITIONS = {
+  "2026-12-01": {
+    "dateStr": "Tuesday December 1 2026",
+    "editionLabel": "2026年12月1日 (火) 号 【本日・最新・全12記事】",
+    "tagline": "特集：米アンソロピック耐量子暗号解読とAI安全延期・英原発不明がん血液検査導入・日本の寺社銅窃盗急増・名優らのAI人格権要求・世界チェス選手権第6局",
+    "topLeadSlug": "anthropic-cracks-post-quantum-encryption",
+    "subLeadSlugs": [
+      "darwin-gas-giant-carcinogenic-pollutant",
+      "england-gene-blood-test-mystery-cancers",
+      "japan-temples-shrines-copper-theft-surge"
+    ],
+    "leftDispatches": [
+      "australia-greens-back-eu-trade-deal",
+      "blanchett-winslet-mckellen-ai-deepfakes-action",
+      "hawaiian-women-traditional-ocean-navigators",
+      "teaching-english-japan-ninja-village-adulthood"
+    ],
+    "rightDigestSlugs": [
+      "doctor-elderly-patient-ageism-healthcare",
+      "uk-national-reading-movement-permanent",
+      "old-acropolis-museum-reopens-athens-art",
+      "sindarov-second-win-world-chess-game-6"
+    ]
+  },
   "2026-11-30": {
     "dateStr": "Monday November 30 2026",
-    "editionLabel": "2026年11月30日 (月) 号 【本日・最新・全12記事】",
+    "editionLabel": "2026年11月30日 (月) 号 【全12記事・アーカイブ】",
     "tagline": "特集：英5歳からのデジタル教育改革・スペイン右派勝利の欧州衝撃・マカオ民主派実刑・SNSアルゴリズムと若者の主体性・世界チェス選手権第5局",
     "topLeadSlug": "england-five-year-olds-digital-skills-curriculum",
     "subLeadSlugs": [

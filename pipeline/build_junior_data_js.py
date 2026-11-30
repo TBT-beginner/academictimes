@@ -78,9 +78,32 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-12-01": {
+        "dateStr": "Tuesday December 1 2026",
+        "editionLabel": "2026年12月1日 (火) 号 【本日・最新・全12記事】",
+        "tagline": "特集：米アンソロピック耐量子暗号解読とAI安全延期・英原発不明がん血液検査導入・日本の寺社銅窃盗急増・名優らのAI人格権要求・世界チェス選手権第6局",
+        "topLeadSlug": "anthropic-cracks-post-quantum-encryption",
+        "subLeadSlugs": [
+            "darwin-gas-giant-carcinogenic-pollutant",
+            "england-gene-blood-test-mystery-cancers",
+            "japan-temples-shrines-copper-theft-surge"
+        ],
+        "leftDispatches": [
+            "australia-greens-back-eu-trade-deal",
+            "blanchett-winslet-mckellen-ai-deepfakes-action",
+            "hawaiian-women-traditional-ocean-navigators",
+            "teaching-english-japan-ninja-village-adulthood"
+        ],
+        "rightDigestSlugs": [
+            "doctor-elderly-patient-ageism-healthcare",
+            "uk-national-reading-movement-permanent",
+            "old-acropolis-museum-reopens-athens-art",
+            "sindarov-second-win-world-chess-game-6"
+        ]
+    },
     "2026-11-30": {
         "dateStr": "Monday November 30 2026",
-        "editionLabel": "2026年11月30日 (月) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年11月30日 (月) 号 【全12記事・アーカイブ】",
         "tagline": "特集：英5歳からのデジタル教育改革・スペイン右派勝利の欧州衝撃・マカオ民主派実刑・SNSアルゴリズムと若者の主体性・世界チェス選手権第5局",
         "topLeadSlug": "england-five-year-olds-digital-skills-curriculum",
         "subLeadSlugs": [
