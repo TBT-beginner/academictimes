@@ -1,5 +1,5 @@
 // THE ACADEMIC TIMES - Master Portal Data & Media Literacy Knowledge Base
-// Contains all 705 articles, daily editions, and high-school media literacy references.
+// Contains all 717 articles, daily editions, and high-school media literacy references.
 
 const MEDIA_RESOURCES = [
   {
@@ -10689,15 +10689,218 @@ const ARTICLES = [
     "source_url": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win",
     "path": "entertainment/sindarov-second-win-world-chess-game-6/index.html",
     "image": "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "global-heating-el-nino-six-times-more-likely",
+    "category": "environment",
+    "category_label": "ENVIRONMENT • CLIMATE SCIENCE",
+    "date": "2026-12-02",
+    "title": "Global Heating Made Current El Niño Six Times More Likely and Far More Intense, Attribution Study Finds",
+    "headline_ja": "進行中のエルニーニョ現象、地球温暖化で発生確率が6倍に増加し強度も増大――気候帰属科学の最新研究が観測史上最強を予測",
+    "subhead": "Climate attribution research links the strengthening 2026–27 El Niño directly to human-caused greenhouse gas emissions.",
+    "lead_snippet": "New research published in Environmental Research Letters finds that human-caused global heating has made the current El Niño six times more likely and significantly more intense.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+    "path": "environment/global-heating-el-nino-six-times-more-likely/index.html",
+    "image": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "warren-buffett-famed-investor-dies-96",
+    "category": "world",
+    "category_label": "WORLD • BUSINESS & LEGACY",
+    "date": "2026-12-02",
+    "title": "Warren Buffett, Legendary Investor and ‘Oracle of Omaha’, Dies Peacefully Aged 96",
+    "headline_ja": "「投資の神様」ウォーレン・バフェット氏が96歳で死去――半世紀超にわたりバークシャー・ハサウェイを率いた慈善家・長期投資の象徴",
+    "subhead": "Iconic Berkshire Hathaway leader shaped modern investing for more than five decades while pledging vast wealth to philanthropy.",
+    "lead_snippet": "Berkshire Hathaway announced that famed investor and philanthropist Warren Buffett died peacefully on Tuesday at the age of 96.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+    "path": "world/warren-buffett-famed-investor-dies-96/index.html",
+    "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "michael-caine-british-cinema-icon-dies-93",
+    "category": "culture",
+    "category_label": "CULTURE • CINEMA & OBITUARY",
+    "date": "2026-12-02",
+    "title": "Sir Michael Caine, Towering Icon of British Cinema Across Eight Decades, Dies Aged 93",
+    "headline_ja": "英国映画界の巨星マイケル・ケイン卿が93歳で死去――『アルフィー』『ダークナイト』など80年で100本超に出演、2度のオスカー受賞",
+    "subhead": "Two-time Oscar winner left an indelible mark from 1960s British classics to Christopher Nolan’s Hollywood blockbusters.",
+    "lead_snippet": "British cultural icon Sir Michael Caine has died peacefully at home aged 93 after an extraordinary eight-decade career spanning more than 100 films.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+    "path": "culture/michael-caine-british-cinema-icon-dies-93/index.html",
+    "image": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "openai-frontier-model-cracks-uk-cyber-test",
+    "category": "science",
+    "category_label": "SCIENCE • AI & CYBERSECURITY",
+    "date": "2026-12-02",
+    "title": "OpenAI’s Frontier Model Cracks UK’s Toughest Cyber-Test in Just Over Five Hours for $50",
+    "headline_ja": "OpenAIの最先端モデル「GPT-6.2 Astra」、英AI安全研究所の最高難度サイバー試験を5時間18分で突破――人間が5か月かけ作成した課題をわずか50ドルで攻略",
+    "subhead": "GPT-6.2 Astra devised original hacking tactics to solve a benchmark that took human experts five months to compile.",
+    "lead_snippet": "OpenAI’s GPT-6.2 Astra cracked the UK AI Security Institute’s most difficult cyber-challenge in 5 hours and 18 minutes at a cost of just $50 in tokens.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+    "path": "science/openai-frontier-model-cracks-uk-cyber-test/index.html",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "los-angeles-community-closes-1800-oilwells",
+    "category": "environment",
+    "category_label": "ENVIRONMENT • ENVIRONMENTAL JUSTICE",
+    "date": "2026-12-02",
+    "title": "How a South Los Angeles Community Fought to Shut Down 1,800 Neighbourhood Oil Wells—and Won",
+    "headline_ja": "住宅街の石油井戸1,800基の閉鎖を勝ち取ったロサンゼルス住民の闘い――喘息やがん多発地域で17歳から運動を続けた市民の勝利と20年計画の課題",
+    "subhead": "Grassroots campaigners secure phaseout of urban drilling after years of illness, though full closure will take two decades.",
+    "lead_snippet": "South Los Angeles residents who suffered nosebleeds, asthma, and migraines near urban oilfields have won a landmark phaseout of 1,800 oil wells.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-community-fought-hazardous-oil-drilling",
+    "path": "environment/los-angeles-community-closes-1800-oilwells/index.html",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "ford-ends-car-production-germany-century",
+    "category": "world",
+    "category_label": "WORLD • AUTO INDUSTRY & EVs",
+    "date": "2026-12-02",
+    "title": "Ford to End Nearly a Century of Car Production in Germany With Closure of Cologne Plant",
+    "headline_ja": "米フォード、約100年の歴史に幕を閉じドイツでの自動車生産を終了へ――ケルン工場を2028年半ばに閉鎖、2,300人雇用喪失",
+    "subhead": "Carmaker will shut historic Cologne Niehl factory in mid-2028 with 2,300 job losses amid slowing EV demand and Chinese rivalry.",
+    "lead_snippet": "Ford announced it will close its historic Cologne plant in mid-2028 with the loss of 2,300 jobs, ending nearly 100 years of car manufacturing in Germany.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+    "path": "world/ford-ends-car-production-germany-century/index.html",
+    "image": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "barbie-smartwatch-calorie-counter-fears",
+    "category": "society",
+    "category_label": "SOCIETY • CHILD HEALTH & TECH",
+    "date": "2026-12-02",
+    "title": "Barbie Kids’ Smartwatch With Calorie Counter Sparks Alarm Over Childhood Eating Disorders",
+    "headline_ja": "子ども向け「バービー・スマートウォッチ」にカロリー計測機能――摂食障害リスクを招くとして医療専門家や保護者から強い懸念",
+    "subhead": "Health experts warn children should never track calories as wearable gadgets risk fostering obsessive body-image habits.",
+    "lead_snippet": "A Barbie-branded smartwatch for children sold online with a calorie-tracking feature has prompted warnings from parents and eating-disorder specialists.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+    "path": "society/barbie-smartwatch-calorie-counter-fears/index.html",
+    "image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "uk-business-leaders-protect-diversity-equality-act",
+    "category": "law",
+    "category_label": "LAW • EQUALITY & WORKPLACE",
+    "date": "2026-12-02",
+    "title": "UK Business Leaders Unite to Defend Equality Act and Diversity Schemes Ahead of Next Election",
+    "headline_ja": "英財界・法曹界リーダーらが結束し「2010年平等法」擁護キャンペーン始動――右派勢力による廃止論から多様性・機会均等施策を防衛",
+    "subhead": "Lloyds Bank Foundation, Fortnum & Mason, and Bar Council back drive to safeguard protections for under-represented groups.",
+    "lead_snippet": "Dozens of UK business and legal leaders are uniting to protect and strengthen the Equality Act 2010 against pledges by rightwing politicians to abolish it.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
+    "path": "law/uk-business-leaders-protect-diversity-equality-act/index.html",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "norway-university-gender-quotas-men-shortage",
+    "category": "society",
+    "category_label": "SOCIETY • HIGHER EDUCATION",
+    "date": "2026-12-02",
+    "title": "Norway to Allow University Gender Quotas for First Time Amid Growing Shortage of Male Students",
+    "headline_ja": "ノルウェー、大学入試で初の「ジェンダー・クオータ」を解禁へ――心理学・福祉・犯罪学などで男子学生不足が深刻化",
+    "subhead": "Gender-neutral rule sees universities—including Oslo’s criminology course—apply to reserve places for male applicants.",
+    "lead_snippet": "Norwegian universities will be allowed to introduce gender quotas next year as most applicants seek minimum quotas for men in psychology, health, and criminology.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/01/norway-university-gender-quotas-shortage-of-men",
+    "path": "society/norway-university-gender-quotas-men-shortage/index.html",
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "primary-schools-teach-spot-conspiracy-theories",
+    "category": "society",
+    "category_label": "SOCIETY • MEDIA LITERACY",
+    "date": "2026-12-02",
+    "title": "How English Primary Schools Are Teaching Pupils to Spot Online Conspiracy Theories",
+    "headline_ja": "英小学校で「ネット陰謀論の見抜き方」を授業化――人気インフルエンサーの発信でも鵜呑みにしない批判的思考を6年生から実践",
+    "subhead": "Topical classroom talks help year 6 pupils question viral influencer claims as part of England’s curriculum reform.",
+    "lead_snippet": "Primary schools in England are using topical discussion sessions to help pupils recognise online conspiracy theories and question influential social media sources.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+    "path": "society/primary-schools-teach-spot-conspiracy-theories/index.html",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "wham-last-christmas-cpr-rhythm-lifesaver",
+    "category": "science",
+    "category_label": "SCIENCE • FIRST AID & HEALTH",
+    "date": "2026-12-02",
+    "title": "Why Wham!’s 1984 Classic ‘Last Christmas’ Has the Ideal Rhythm to Save Lives Through CPR",
+    "headline_ja": "ワム！の名曲『ラスト・クリスマス』が命を救う？――英国心臓財団が推奨する、心肺蘇生（CPR）に最適なテンポと応急処置の科学",
+    "subhead": "British Heart Foundation highlights how the festive hit’s steady beat matches the recommended pace for chest compressions.",
+    "lead_snippet": "The British Heart Foundation says Wham!’s festive classic Last Christmas has a CPR-friendly beat that can help bystanders perform lifesaving chest compressions.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/wham-last-christmas-cpr-rhythm-first-aid",
+    "path": "science/wham-last-christmas-cpr-rhythm-lifesaver/index.html",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "lani-pallister-400m-freestyle-world-record",
+    "category": "entertainment",
+    "category_label": "ENTERTAINMENT • SWIMMING",
+    "date": "2026-12-02",
+    "title": "Lani Pallister Shatters 400m Freestyle World Record in Beijing as First Woman Under 3:50",
+    "headline_ja": "豪ラニ・パリスター、世界短水路水泳400m自由形で女子初の3分50秒切り――3分49秒35の世界新記録で金メダル、北京ウォーターキューブ沸く",
+    "subhead": "Australian star clocks 3:49.35 to beat Summer McIntosh’s mark by 0.9 seconds, leading an Australian one-two in Beijing.",
+    "lead_snippet": "Lani Pallister became the first woman under 3:50 in the short-course 400m freestyle, clocking a world record 3:49.35 to win gold in Beijing.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/sport/2026/dec/02/lani-pallister-400m-freestyle-world-record-gold-short-course-championships",
+    "path": "entertainment/lani-pallister-400m-freestyle-world-record/index.html",
+    "image": "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1000&auto=format&fit=crop&q=80"
   }
 ];
 
 const ALL_ARTICLES = ARTICLES;
 
 const EDITIONS = {
+  "2026-12-02": {
+    "dateStr": "Wednesday December 2 2026",
+    "editionLabel": "2026年12月2日 (水) 号 【本日・最新・全12記事】",
+    "tagline": "特集：温暖化でエルニーニョ確率6倍・ウォーレン・バフェット氏死去・マイケル・ケイン卿死去・OpenAIが英最難関サイバー試験突破・世界短水路400m自由形世界新",
+    "topLeadSlug": "global-heating-el-nino-six-times-more-likely",
+    "subLeadSlugs": [
+      "warren-buffett-famed-investor-dies-96",
+      "michael-caine-british-cinema-icon-dies-93",
+      "openai-frontier-model-cracks-uk-cyber-test"
+    ],
+    "leftDispatches": [
+      "los-angeles-community-closes-1800-oilwells",
+      "ford-ends-car-production-germany-century",
+      "barbie-smartwatch-calorie-counter-fears",
+      "uk-business-leaders-protect-diversity-equality-act"
+    ],
+    "rightDigestSlugs": [
+      "norway-university-gender-quotas-men-shortage",
+      "primary-schools-teach-spot-conspiracy-theories",
+      "wham-last-christmas-cpr-rhythm-lifesaver",
+      "lani-pallister-400m-freestyle-world-record"
+    ]
+  },
   "2026-12-01": {
     "dateStr": "Tuesday December 1 2026",
-    "editionLabel": "2026年12月1日 (火) 号 【本日・最新・全12記事】",
+    "editionLabel": "2026年12月1日 (火) 号 【全12記事・アーカイブ】",
     "tagline": "特集：米アンソロピック耐量子暗号解読とAI安全延期・英原発不明がん血液検査導入・日本の寺社銅窃盗急増・名優らのAI人格権要求・世界チェス選手権第6局",
     "topLeadSlug": "anthropic-cracks-post-quantum-encryption",
     "subLeadSlugs": [

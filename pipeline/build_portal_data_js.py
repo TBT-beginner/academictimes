@@ -196,9 +196,32 @@ def build_portal_data():
     # Group by date
     oct10_slugs = [a["slug"] for a in ARTICLES if a.get("date") == "2026-10-10"]
     editions_dict = {
+        "2026-12-02": {
+            "dateStr": "Wednesday December 2 2026",
+            "editionLabel": "2026年12月2日 (水) 号 【本日・最新・全12記事】",
+            "tagline": "特集：温暖化でエルニーニョ確率6倍・ウォーレン・バフェット氏死去・マイケル・ケイン卿死去・OpenAIが英最難関サイバー試験突破・世界短水路400m自由形世界新",
+            "topLeadSlug": "global-heating-el-nino-six-times-more-likely",
+            "subLeadSlugs": [
+                "warren-buffett-famed-investor-dies-96",
+                "michael-caine-british-cinema-icon-dies-93",
+                "openai-frontier-model-cracks-uk-cyber-test"
+            ],
+            "leftDispatches": [
+                "los-angeles-community-closes-1800-oilwells",
+                "ford-ends-car-production-germany-century",
+                "barbie-smartwatch-calorie-counter-fears",
+                "uk-business-leaders-protect-diversity-equality-act"
+            ],
+            "rightDigestSlugs": [
+                "norway-university-gender-quotas-men-shortage",
+                "primary-schools-teach-spot-conspiracy-theories",
+                "wham-last-christmas-cpr-rhythm-lifesaver",
+                "lani-pallister-400m-freestyle-world-record"
+            ]
+        },
         "2026-12-01": {
             "dateStr": "Tuesday December 1 2026",
-            "editionLabel": "2026年12月1日 (火) 号 【本日・最新・全12記事】",
+            "editionLabel": "2026年12月1日 (火) 号 【全12記事・アーカイブ】",
             "tagline": "特集：米アンソロピック耐量子暗号解読とAI安全延期・英原発不明がん血液検査導入・日本の寺社銅窃盗急増・名優らのAI人格権要求・世界チェス選手権第6局",
             "topLeadSlug": "anthropic-cracks-post-quantum-encryption",
             "subLeadSlugs": [
