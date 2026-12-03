@@ -78,9 +78,55 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-12-04": {
+        "dateStr": "Friday December 4 2026",
+        "editionLabel": "2026年12月4日 (金) 号 【本日・最新・全12記事】",
+        "tagline": "特集：OpenAI・MS・Anthropicら次世代暗号への緊急移行を共同声明・豪NSW原生林伐採2030年終了へ・EU異常気象被害1120億ユーロ倍増・中国のロボット感情遮断スイッチ案・世界チェス選手権第8局",
+        "topLeadSlug": "openai-anthropic-microsoft-urgent-encryption-switch",
+        "subLeadSlugs": [
+            "nsw-ends-native-forest-logging-by-2030",
+            "eu-extreme-weather-costs-112bn-double",
+            "australia-ai-copyright-shakeup-in-doubt"
+        ],
+        "leftDispatches": [
+            "china-proposes-emotions-kill-switch-robot-companions",
+            "norway-ousts-nobel-peace-prize-chief",
+            "lightning-strikes-could-increase-140-percent-heating",
+            "gambia-voters-drop-marbles-electoral-process"
+        ],
+        "rightDigestSlugs": [
+            "england-universities-14bn-loss-foreign-students",
+            "eu-accuses-meta-scam-ads-facebook-instagram",
+            "art-basel-miami-artists-confront-ai-tech",
+            "gukesh-sindarov-draw-game-8-world-chess"
+        ]
+    },
+    "2026-12-03": {
+        "dateStr": "Thursday December 3 2026",
+        "editionLabel": "2026年12月3日 (木) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：ガイア宇宙望遠鏡が解き明かす天の川銀河の謎・大西洋海流AMOC崩壊の危機シミュレーション・NHS心筋梗塞10年予測AI検査・英GCSE定番文学見直し・スカラ座『オテロ』黒塗り廃止",
+        "topLeadSlug": "gaia-space-telescope-goldmine-milky-way",
+        "subLeadSlugs": [
+            "experts-wargame-atlantic-current-amoc-collapse",
+            "nhs-ai-test-predict-heart-attack-decade",
+            "animal-farm-lord-of-flies-dropped-gcse"
+        ],
+        "leftDispatches": [
+            "china-smuggles-banned-ai-chips-export-controls",
+            "syria-ex-general-arrested-france-chemical-attacks",
+            "britons-urged-two-bank-accounts-ai-cyberattacks",
+            "business-insider-cuts-quarter-staff-ai-traffic"
+        ],
+        "rightDigestSlugs": [
+            "pennsylvania-measles-outbreak-worst-decades",
+            "milan-la-scala-drops-blackface-otello-opera",
+            "maceo-parker-funk-saxophonist-dies-83",
+            "classical-concert-mind-wanders-listening"
+        ]
+    },
     "2026-12-02": {
         "dateStr": "Wednesday December 2 2026",
-        "editionLabel": "2026年12月2日 (水) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年12月2日 (水) 号 【全12記事・アーカイブ】",
         "tagline": "特集：温暖化でエルニーニョ確率6倍・ウォーレン・バフェット氏死去・マイケル・ケイン卿死去・OpenAIが英最難関サイバー試験突破・世界短水路400m自由形世界新",
         "topLeadSlug": "global-heating-el-nino-six-times-more-likely",
         "subLeadSlugs": [
