@@ -1,5 +1,5 @@
 // THE ACADEMIC TIMES - Master Portal Data & Media Literacy Knowledge Base
-// Contains all 777 articles, daily editions, and high-school media literacy references.
+// Contains all 789 articles, daily editions, and high-school media literacy references.
 
 const MEDIA_RESOURCES = [
   {
@@ -11769,15 +11769,218 @@ const ARTICLES = [
     "source_url": "https://www.theguardian.com/film/2026/dec/03/nuisance-bear-review-its-humans-v-polar-bears-in-emotional-film-about-climate-crisis-in-the-arctic",
     "path": "environment/nuisance-bear-arctic-climate-dec07/index.html",
     "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "tesla-spacex-merger-talks-end-dec08",
+    "category": "science",
+    "category_label": "SCIENCE • TECH & INDUSTRY",
+    "date": "2026-12-08",
+    "title": "Elon Musk’s Tesla and SpaceX Abruptly Abandon Mooted Mega-Merger Talks",
+    "headline_ja": "イーロン・マスク氏率いるテスラとスペースX、巨大合併交渉を突如打ち切り――企業価値評価が障壁に",
+    "subhead": "A regulatory filing reveals that disagreement over valuation prevented the two technology giants from reaching a deal.",
+    "lead_snippet": "Elon Musk’s Tesla and SpaceX have abruptly ended discussions over a proposed mega-merger after failing to agree on valuation terms.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+    "path": "science/tesla-spacex-merger-talks-end-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "german-car-industry-orders-slump-dec08",
+    "category": "society",
+    "category_label": "SOCIETY • EUROPEAN ECONOMY",
+    "date": "2026-12-08",
+    "title": "Gloom Deepens in German Car Industry as Orders Plunge Nearly 8%",
+    "headline_ja": "ドイツ自動車産業に深まる先行き不安――10月の受注が前月比約8%急落、メルセデスは週35時間労働を一時停止へ",
+    "subhead": "October orders fell steeply while Mercedes agreed to suspend its 35-hour working week amid mounting pressure on European carmakers.",
+    "lead_snippet": "Germany’s car manufacturers suffered a nearly 8% month-on-month fall in orders in October, underscoring deep structural strain across Europe’s auto sector.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+    "path": "society/german-car-industry-orders-slump-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "f1-2026-kimi-antonelli-awards-dec08",
+    "category": "entertainment",
+    "category_label": "ENTERTAINMENT • MOTORSPORT",
+    "date": "2026-12-08",
+    "title": "F1 2026 Season Review: 20-Year-Old Kimi Antonelli Stuns Sport With Mercedes Double",
+    "headline_ja": "2026年F1シーズン総括――20歳の逸材キミ・アントネッリが2年目で世界王者に、メルセデスが2冠達成",
+    "subhead": "Ten victories including five consecutive wins propelled the young Italian to the world title in only his second Formula One campaign.",
+    "lead_snippet": "Aged 20 and in just his second season, Kimi Antonelli claimed the 2026 Formula One world championship as Mercedes secured a commanding double.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/sport/2026/dec/07/f1-2026-awards-kimi-antonelli-was-assured-aggressive-and-a-revelation-in-mercedes-double",
+    "path": "entertainment/f1-2026-kimi-antonelli-awards-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "geminids-meteor-shower-starwatch-dec08",
+    "category": "science",
+    "category_label": "SCIENCE • ASTRONOMY",
+    "date": "2026-12-08",
+    "title": "Starwatch: Prolific Geminids Meteor Shower Set to Illuminate Winter Skies Around Gemini",
+    "headline_ja": "冬の夜空を彩るふたご座流星群が間もなく極大――12月13日夜から14日未明にかけて好条件の観測チャンス",
+    "subhead": "Astronomers advise stargazers to wrap up warm and watch towards the celestial twins after the waxing crescent moon sets.",
+    "lead_snippet": "One of the year’s most reliable meteor showers, the Geminids, will peak between Sunday 13 December and Monday morning under favourable dark-sky conditions.",
+    "source_name": "The Guardian",
+    "source_media_key": "nature",
+    "source_url": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
+    "path": "science/geminids-meteor-shower-starwatch-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "uae-exits-sudan-quad-alliance-dec08",
+    "category": "world",
+    "category_label": "WORLD • DIPLOMACY & UN",
+    "date": "2026-12-08",
+    "title": "UAE Withdraws From Sudan Quad Alliance Amid Push to Lift UK Veto on UN Candidate",
+    "headline_ja": "UAEがスーダン和平の「クアッド」枠組みから離脱――国連事務総長候補への英拒否権解除を狙う外交的賭け",
+    "subhead": "Abu Dhabi’s surprise exit from the diplomatic grouping aims to demonstrate commitment to civilian rule while easing British resistance at the UN.",
+    "lead_snippet": "The United Arab Emirates has exited the Sudan Quad diplomatic alliance in an apparent bid to signal support for a ceasefire and lift a UK veto over its UN secretary general candidate.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+    "path": "world/uae-exits-sudan-quad-alliance-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "golden-globe-nominations-2027-odyssey-dec08",
+    "category": "culture",
+    "category_label": "CULTURE • CINEMA & AWARDS",
+    "date": "2026-12-08",
+    "title": "Golden Globe Nominations 2027: Christopher Nolan’s The Odyssey Leads With Nine Nods",
+    "headline_ja": "2027年ゴールデン・グローブ賞ノミネート発表――クリストファー・ノーラン監督『オデュッセイア』が最多9部門で席巻",
+    "subhead": "Nolan’s epic takes command of awards season ahead of The Invite, La Bola Negra and The Debut, while Digger scores a surprise pair.",
+    "lead_snippet": "Christopher Nolan’s epic The Odyssey leads the 2027 Golden Globe nominations with nine nods, cementing its status as the early frontrunner of awards season.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
+    "path": "culture/golden-globe-nominations-2027-odyssey-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "scotland-salmon-farming-legal-tactics-dec08",
+    "category": "environment",
+    "category_label": "ENVIRONMENT • ANIMAL WELFARE",
+    "date": "2026-12-08",
+    "title": "Salmon-Farming Multinationals in Scotland Accused of Legal ‘Bullyboy Tactics’ Against Activists",
+    "headline_ja": "スコットランドのサーモン養殖多国籍企業、活動家排除へ法的「威圧戦術」と批判――動物福祉めぐる対立激化",
+    "subhead": "Campaigners condemn court bids by Mowi and Bakkafrost to bar two welfare investigators from approaching their marine farms.",
+    "lead_snippet": "Major fish-farming firms Mowi and Bakkafrost face fierce criticism over legal efforts to ban two animal rights activists from documenting conditions at Scottish salmon sites.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+    "path": "environment/scotland-salmon-farming-legal-tactics-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "wigan-wild-beavers-reintroduction-dec08",
+    "category": "environment",
+    "category_label": "ENVIRONMENT • REWILDING",
+    "date": "2026-12-08",
+    "title": "Could Wild Beavers Transform a Post-Industrial Coal Landscape in Wigan?",
+    "headline_ja": "英ウィガンの旧炭鉱跡地に野生ビーバー再導入構想――洪水対策と生物多様性回復の切り札となるか",
+    "subhead": "Local council and conservationists propose bringing ecosystem engineers back to the former Bickershaw colliery to curb flooding and revive wildlife.",
+    "lead_snippet": "Wigan council and conservation bodies have proposed reintroducing wild beavers to the former Bickershaw colliery site to help tackle flooding and boost biodiversity.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan",
+    "path": "environment/wigan-wild-beavers-reintroduction-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "brazil-racial-segregation-map-project-dec08",
+    "category": "world",
+    "category_label": "WORLD • LATIN AMERICA",
+    "date": "2026-12-08",
+    "title": "Interactive Map Project Exposes Deep Racial Segregation Across Brazil’s Cities",
+    "headline_ja": "「黒人は郊外へ」――オンライン地図プロジェクトが可視化したブラジル都市部の根深い人種的居住隔離",
+    "subhead": "A new online platform details how white residents enjoy superior access to jobs and infrastructure while Black families remain concentrated on urban margins.",
+    "lead_snippet": "A detailed online mapping project in Brazil has revealed stark patterns of racial segregation, showing how access to employment and public infrastructure remains deeply unequal.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+    "path": "world/brazil-racial-segregation-map-project-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "uk-new-barristers-diversity-global-good-dec08",
+    "category": "law",
+    "category_label": "LAW • LEGAL PROFESSION",
+    "date": "2026-12-08",
+    "title": "Legal Educators Defend Diversity Among New UK Barristers as a ‘Global Good’",
+    "headline_ja": "英国の新人法廷弁護士の多様性は「世界的な公益」――法曹関係者らがSNS上の差別的批判に反論",
+    "subhead": "Senior lawyers and academics respond to viral online abuse by arguing that international legal training strengthens global standards of justice.",
+    "lead_snippet": "Legal scholars and senior barristers have defended the diversity of newly called barristers in the UK after viral social media remarks sparked racist abuse.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/law/2026/dec/04/diversity-among-new-barristers-is-a-global-good",
+    "path": "law/uk-new-barristers-diversity-global-good-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "climate-crisis-christmas-chocolate-prices-dec08",
+    "category": "society",
+    "category_label": "SOCIETY • CLIMATE & CONSUMERS",
+    "date": "2026-12-08",
+    "title": "Shrinking Tubs, Higher Prices: How the Climate Crisis Hit Christmas Chocolate",
+    "headline_ja": "減る内容量、上がる価格――気候危機によるカカオ高騰が直撃した英国のクリスマス定番チョコレート",
+    "subhead": "Soaring cocoa costs driven by extreme weather have forced confectionery brands to raise prices and shrink festive tubs.",
+    "lead_snippet": "Festive chocolate favourites such as Quality Street and Celebrations now cost up to double what they did a few years ago as climate-driven cocoa price hikes hit consumers.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+    "path": "society/climate-crisis-christmas-chocolate-prices-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1000&auto=format&fit=crop&q=80"
+  },
+  {
+    "slug": "bedfordshire-datacentre-co2-legal-challenge-dec08",
+    "category": "law",
+    "category_label": "LAW • CLIMATE & TECH",
+    "date": "2026-12-08",
+    "title": "Bedfordshire Datacentre Plan Faces Legal Challenge Over Unassessed Carbon Emissions",
+    "headline_ja": "英ベッドフォードシャーの巨大データセンター計画に法的異議――CO2排出と環境影響評価の欠如を問題視",
+    "subhead": "Campaigners argue the local council erred in law by approving the Houghton Regis site without a formal environmental impact assessment.",
+    "lead_snippet": "A major datacentre approved near the M1 in Bedfordshire faces a legal challenge from campaigners warning it could blow a large hole in Britain’s carbon budget.",
+    "source_name": "The Guardian",
+    "source_media_key": "the-guardian",
+    "source_url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+    "path": "law/bedfordshire-datacentre-co2-legal-challenge-dec08/index.html",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1000&auto=format&fit=crop&q=80"
   }
 ];
 
 const ALL_ARTICLES = ARTICLES;
 
 const EDITIONS = {
+  "2026-12-08": {
+    "dateStr": "Tuesday December 8 2026",
+    "editionLabel": "2026年12月8日 (火) 号 【本日・最新・全12記事】",
+    "tagline": "特集：テスラとスペースXの合併協議打ち切り・独自動車産業の受注急減・UAEスーダン同盟離脱と国連事務総長選・気候危機が直撃するクリスマスチョコ高騰・英データセンターCO2訴訟",
+    "topLeadSlug": "tesla-spacex-merger-talks-end-dec08",
+    "subLeadSlugs": [
+      "german-car-industry-orders-slump-dec08",
+      "uae-exits-sudan-quad-alliance-dec08",
+      "bedfordshire-datacentre-co2-legal-challenge-dec08"
+    ],
+    "leftDispatches": [
+      "climate-crisis-christmas-chocolate-prices-dec08",
+      "scotland-salmon-farming-legal-tactics-dec08",
+      "brazil-racial-segregation-map-project-dec08",
+      "uk-new-barristers-diversity-global-good-dec08"
+    ],
+    "rightDigestSlugs": [
+      "geminids-meteor-shower-starwatch-dec08",
+      "wigan-wild-beavers-reintroduction-dec08",
+      "golden-globe-nominations-2027-odyssey-dec08",
+      "f1-2026-kimi-antonelli-awards-dec08"
+    ]
+  },
   "2026-12-07": {
     "dateStr": "Monday December 7 2026",
-    "editionLabel": "2026年12月7日 (月) 号 【本日・最新・全12記事】",
+    "editionLabel": "2026年12月7日 (月) 号 【全12記事・アーカイブ】",
     "tagline": "特集：英ヒルズボロ法案最終修正を巡る対立・公務員説明責任と議会特権・現代奴隷制5000万人の現実・ケニア野生動物保護区長逮捕・北極圏シロクマと気候危機",
     "topLeadSlug": "hillsborough-law-amendment-dec07",
     "subLeadSlugs": [

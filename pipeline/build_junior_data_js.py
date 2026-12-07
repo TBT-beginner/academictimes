@@ -78,9 +78,32 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-12-08": {
+        "dateStr": "Tuesday December 8 2026",
+        "editionLabel": "2026年12月8日 (火) 号 【本日・最新・全12記事】",
+        "tagline": "特集：テスラとスペースXの合併協議打ち切り・独自動車産業の受注急減・UAEスーダン同盟離脱と国連事務総長選・気候危機が直撃するクリスマスチョコ高騰・英データセンターCO2訴訟",
+        "topLeadSlug": "tesla-spacex-merger-talks-end-dec08",
+        "subLeadSlugs": [
+            "german-car-industry-orders-slump-dec08",
+            "uae-exits-sudan-quad-alliance-dec08",
+            "bedfordshire-datacentre-co2-legal-challenge-dec08"
+        ],
+        "leftDispatches": [
+            "climate-crisis-christmas-chocolate-prices-dec08",
+            "scotland-salmon-farming-legal-tactics-dec08",
+            "brazil-racial-segregation-map-project-dec08",
+            "uk-new-barristers-diversity-global-good-dec08"
+        ],
+        "rightDigestSlugs": [
+            "geminids-meteor-shower-starwatch-dec08",
+            "wigan-wild-beavers-reintroduction-dec08",
+            "golden-globe-nominations-2027-odyssey-dec08",
+            "f1-2026-kimi-antonelli-awards-dec08"
+        ]
+    },
     "2026-12-07": {
         "dateStr": "Monday December 7 2026",
-        "editionLabel": "2026年12月7日 (月) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年12月7日 (月) 号 【全12記事・アーカイブ】",
         "tagline": "特集：英ヒルズボロ法案最終修正を巡る対立・公務員説明責任と議会特権・現代奴隷制5000万人の現実・ケニア野生動物保護区長逮捕・北極圏シロクマと気候危機",
         "topLeadSlug": "hillsborough-law-amendment-dec07",
         "subLeadSlugs": [
