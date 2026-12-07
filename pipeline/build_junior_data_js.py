@@ -78,9 +78,78 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-12-07": {
+        "dateStr": "Monday December 7 2026",
+        "editionLabel": "2026年12月7日 (月) 号 【本日・最新・全12記事】",
+        "tagline": "特集：英ヒルズボロ法案最終修正を巡る対立・公務員説明責任と議会特権・現代奴隷制5000万人の現実・ケニア野生動物保護区長逮捕・北極圏シロクマと気候危機",
+        "topLeadSlug": "hillsborough-law-amendment-dec07",
+        "subLeadSlugs": [
+            "public-servants-accountability-bill-dec07",
+            "modern-slavery-century-convention-dec07",
+            "kenya-ol-pejeta-conservation-arrest-dec07"
+        ],
+        "leftDispatches": [
+            "bt-engineers-abuse-surge-dec07",
+            "tonsillitis-nhs-surgery-rules-dec07",
+            "nuisance-bear-arctic-climate-dec07",
+            "george-piro-saddam-interrogation-dec07"
+        ],
+        "rightDigestSlugs": [
+            "dining-across-divide-scotland-dec07",
+            "ibrahim-mahama-art-power-list-dec07",
+            "cliff-richard-oldest-uk-no1-dec07",
+            "ray-gunn-brad-bird-animation-dec07"
+        ]
+    },
+    "2026-12-06": {
+        "dateStr": "Sunday December 6 2026",
+        "editionLabel": "2026年12月6日 (日) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：英ビジネス相が新規AI規制法を否定・NHS廊下診療ワースト病院公表へ・AIデータセンター建設への地域反発・カシミール湖生態系危機・ロンドンの暗渠河川再生計画",
+        "topLeadSlug": "uk-rejects-new-ai-regulation-law-dec06",
+        "subLeadSlugs": [
+            "nhs-corridor-care-crisis-league-tables-dec06",
+            "scotland-ai-datacentres-local-rebellion-dec06",
+            "kashmir-wular-lake-ecological-collapse-dec06"
+        ],
+        "leftDispatches": [
+            "uk-online-creators-ad-rules-trust-dec06",
+            "premier-league-manchester-city-verdict-dec06",
+            "london-buried-rivers-daylighting-drive-dec06",
+            "england-neighbourhood-recovery-teams-dec06"
+        ],
+        "rightDigestSlugs": [
+            "uk-apricot-kernel-supplement-ban-call-dec06",
+            "new-wave-film-composers-behemoth-dec06",
+            "global-majority-bush-theatre-thriller-dec06",
+            "tottenham-arsenal-north-london-derby-dec06"
+        ]
+    },
+    "2026-12-05": {
+        "dateStr": "Saturday December 5 2026",
+        "editionLabel": "2026年12月5日 (土) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：ロンドンで超党派のAI規制要求デモ・独がナチス略奪の先史遺物をギリシャへ返還・英農家の自然保護補助金削減懸念・英EU若者移動制度枠判明・NASA宇宙マラソン挑戦",
+        "topLeadSlug": "london-protesters-demand-ai-regulation-dec05",
+        "subLeadSlugs": [
+            "germany-returns-prehistoric-artefacts-greece-dec05",
+            "england-farmers-nature-funding-dec05",
+            "uk-eu-youth-mobility-places-dec05"
+        ],
+        "leftDispatches": [
+            "ai-medical-influencers-supplements-dec05",
+            "england-fire-chiefs-flood-funding-dec05",
+            "nigerian-journalists-cyberstalking-detention-dec05",
+            "naga-ancestors-remains-repatriation-dec05"
+        ],
+        "rightDigestSlugs": [
+            "nasa-astronaut-space-marathon-dec05",
+            "nasa-contractor-stolen-lunar-wheel-dec05",
+            "uk-university-international-student-licence-dec05",
+            "tupac-tapes-netflix-documentary-dec05"
+        ]
+    },
     "2026-12-04": {
         "dateStr": "Friday December 4 2026",
-        "editionLabel": "2026年12月4日 (金) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年12月4日 (金) 号 【全12記事・アーカイブ】",
         "tagline": "特集：OpenAI・MS・Anthropicら次世代暗号への緊急移行を共同声明・豪NSW原生林伐採2030年終了へ・EU異常気象被害1120億ユーロ倍増・中国のロボット感情遮断スイッチ案・世界チェス選手権第8局",
         "topLeadSlug": "openai-anthropic-microsoft-urgent-encryption-switch",
         "subLeadSlugs": [

@@ -2279,6 +2279,9 @@ for _batch_mod, _batch_var in [
     ("batch56_articles_data", "BATCH56_SENIOR"),
     ("batch57_articles_data", "BATCH57_SENIOR"),
     ("batch58_articles_data", "BATCH58_SENIOR"),
+    ("batch59_articles_data", "BATCH59_SENIOR"),
+    ("batch60_articles_data", "BATCH60_SENIOR"),
+    ("batch61_articles_data", "BATCH61_SENIOR"),
 ]:
     try:
         _mod = __import__(_batch_mod)
