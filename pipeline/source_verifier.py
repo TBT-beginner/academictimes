@@ -76,7 +76,7 @@ def pre_update_source_verification(articles, target_edition_date=None):
             continue
 
         # 2. Date Contemporaneity & Categorization Rules
-        url_is_past = any(f"/{y}/" in src_url or f"-{y}-" in src_url or f"-0{y[-2:]}-" in src_url for y in ["2020", "2021", "2022", "2023", "2024", "2025"])
+        url_is_past = ("/2026/" not in src_url) and any(f"/{y}/" in src_url or f"-{y}-" in src_url or f"-0{y[-2:]}-" in src_url for y in ["2020", "2021", "2022", "2023", "2024", "2025"])
         is_past_news = art.get("is_past_news") or ("過去のニュース深掘り" in art.get("category_label", ""))
         is_foundational = art.get("is_foundational") or ("過去の基礎論文解説" in art.get("category_label", ""))
 

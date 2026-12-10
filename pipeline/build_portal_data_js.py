@@ -196,9 +196,55 @@ def build_portal_data():
     # Group by date
     oct10_slugs = [a["slug"] for a in ARTICLES if a.get("date") == "2026-10-10"]
     editions_dict = {
+        "2026-12-10": {
+            "dateStr": "Thursday December 10 2026",
+            "editionLabel": "2026年12月10日 (木) 号 【本日・最新・全12記事】",
+            "tagline": "特集：大西洋海流AMOC崩壊の存亡危機・伊とNASA初の月面居住施設契約・中国オープンAIのサイバー攻撃性能・スーダン破綻国家化への警鐘・データセンター投資と雇用効果",
+            "topLeadSlug": "atlantic-current-amoc-collapse-threat-dec10",
+            "subLeadSlugs": [
+                "italy-nasa-moon-habitat-deal-dec10",
+                "chinese-open-weight-ai-cyber-attacks-dec10",
+                "sudan-war-failed-state-hamdok-warning-dec10"
+            ],
+            "leftDispatches": [
+                "scotland-datacentre-investment-jobs-analysis-dec10",
+                "infant-measles-early-vaccine-guidance-dec10",
+                "jcb-chief-questioned-mps-russia-claims-dec10",
+                "melrose-industries-buyout-bid-ftse-dec10"
+            ],
+            "rightDigestSlugs": [
+                "pallid-harrier-rare-bird-sightings-britain-dec10",
+                "spotify-wrapped-audio-twin-disconnection-dec10",
+                "sundance-2027-boulder-lineup-announced-dec10",
+                "porto-stuns-liverpool-champions-league-dec10"
+            ]
+        },
+        "2026-12-09": {
+            "dateStr": "Wednesday December 9 2026",
+            "editionLabel": "2026年12月9日 (水) 号 【全12記事・アーカイブ】",
+            "tagline": "特集：AI解析で海王星外側に新準惑星発見・化石燃料CO2排出が過去最高・英大学4.4万人に閉校リスク・共同正犯法の不公正問題・映画『デューン PART3』公開評",
+            "topLeadSlug": "dwarf-planet-ai-neptune-dec09",
+            "subLeadSlugs": [
+                "fossil-fuel-carbon-emissions-record-dec09",
+                "uk-universities-closure-risk-dec09",
+                "joint-enterprise-law-injustice-dec09"
+            ],
+            "leftDispatches": [
+                "oldest-elephant-butchery-ethiopia-dec09",
+                "hargreaves-lansdown-cyber-attack-dec09",
+                "nhs-maternity-inequalities-pledge-dec09",
+                "penal-populism-uk-prisons-crisis-dec09"
+            ],
+            "rightDigestSlugs": [
+                "london-school-fined-sanctions-breach-dec09",
+                "dune-part-three-villeneuve-review-dec09",
+                "rsc-three-musketeers-glam-rock-dec09",
+                "mbappe-real-madrid-arsenal-clash-dec09"
+            ]
+        },
         "2026-12-08": {
             "dateStr": "Tuesday December 8 2026",
-            "editionLabel": "2026年12月8日 (火) 号 【本日・最新・全12記事】",
+            "editionLabel": "2026年12月8日 (火) 号 【全12記事・アーカイブ】",
             "tagline": "特集：テスラとスペースXの合併協議打ち切り・独自動車産業の受注急減・UAEスーダン同盟離脱と国連事務総長選・気候危機が直撃するクリスマスチョコ高騰・英データセンターCO2訴訟",
             "topLeadSlug": "tesla-spacex-merger-talks-end-dec08",
             "subLeadSlugs": [
