@@ -78,9 +78,101 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-12-14": {
+        "dateStr": "Monday December 14 2026",
+        "editionLabel": "2026年12月14日 (月) 号 【本日・最新・全12記事】",
+        "tagline": "特集：スーダン内戦の飢餓兵器化に英閣僚が非難・英中銀2か月連続利上げ見通し・Nvidia半導体輸出問題で米商務長官追及・アマゾン住民消防団の気候戦争・英企業連続サイバー攻撃",
+        "topLeadSlug": "sudan-war-hunger-weapon-dec14",
+        "subLeadSlugs": [
+            "bank-of-england-rate-hike-dec14",
+            "nvidia-chips-lutnick-scrutiny-dec14",
+            "amazon-volunteer-fire-brigade-dec14"
+        ],
+        "leftDispatches": [
+            "uk-firms-cyber-attacks-dec14",
+            "palestine-action-terrorism-appeal-dec14",
+            "derby-students-debt-futures-dec14",
+            "retailers-real-ostrich-feathers-dec14"
+        ],
+        "rightDigestSlugs": [
+            "mosquitoes-festival-beer-study-dec14",
+            "aston-martin-ondas-deal-ended-dec14",
+            "jane-austen-minor-characters-dec14",
+            "basquiat-documentary-film-review-dec14"
+        ]
+    },
+    "2026-12-13": {
+        "dateStr": "Sunday December 13 2026",
+        "editionLabel": "2026年12月13日 (日) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：中国支配に挑む欧州ビタミン産業・英ゼロ時間契約禁止を巡る労使対立・脱成長論と経済成長の行方・米民主党2028年大会フィラデルフィア開催・偽アプリ詐欺の脅威",
+        "topLeadSlug": "vitamin-valley-europe-china-supply-dec13",
+        "subLeadSlugs": [
+            "uk-unions-cbi-zero-hours-ban-dec13",
+            "economic-growth-progressive-politics-dec13",
+            "philadelphia-2028-democratic-convention-dec13"
+        ],
+        "leftDispatches": [
+            "fake-mobile-apps-google-play-scam-dec13",
+            "louisiana-house-midterm-runoffs-dec13",
+            "nobel-laureate-anne-carson-literature-dec13",
+            "whitney-museum-desktop-internet-art-dec13"
+        ],
+        "rightDigestSlugs": [
+            "michael-sheen-welsh-national-theatre-dec13",
+            "harry-kane-bbc-spoty-2026-dec13",
+            "arsenal-lead-man-city-chelsea-draw-dec13",
+            "crystal-palace-man-utd-relegation-dec13"
+        ]
+    },
+    "2026-12-12": {
+        "dateStr": "Saturday December 12 2026",
+        "editionLabel": "2026年12月12日 (土) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：Nvidiaジェンスン・フアン氏巡る対中調査の波紋・記録的豪雨でデスバレーに古代湖復活・英ハチ殺傷農薬の密室承認疑惑・ナノ分子の極小クリスマスツリー・少年司法の議論",
+        "topLeadSlug": "nvidia-jensen-huang-china-inquiry-dec12",
+        "subLeadSlugs": [
+            "death-valley-lake-manly-dec12",
+            "uk-bee-pesticides-secrecy-dec12",
+            "uae-un-sudan-arms-inquiry-dec12"
+        ],
+        "leftDispatches": [
+            "tiniest-molecular-christmas-tree-dec12",
+            "juvenile-justice-minors-debate-dec12",
+            "female-climate-activists-abuse-dec12",
+            "uk-teacher-free-speech-cleared-dec12"
+        ],
+        "rightDigestSlugs": [
+            "uk-orthodox-digital-divide-dec12",
+            "edward-lucie-smith-poetry-legacy-dec12",
+            "don-mclean-american-pie-legacy-dec12",
+            "glam-rock-guitar-awakening-dec12"
+        ]
+    },
+    "2026-12-11": {
+        "dateStr": "Friday December 11 2026",
+        "editionLabel": "2026年12月11日 (金) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：英気象庁が2027年観測史上最高気温を予測・AIがもたらす未曾有の所得格差・英エリトリア渡航禁止措置で外交衝突・AIレーザー除草ロボット・英Aレベル試験の選択式拡大案",
+        "topLeadSlug": "met-office-2027-hottest-year-forecast-dec11",
+        "subLeadSlugs": [
+            "ai-income-inequality-workers-machines-dec11",
+            "eritrea-uk-visa-ban-clash-dec11",
+            "ai-laser-robots-weed-killing-dec11"
+        ],
+        "leftDispatches": [
+            "uk-exams-multiple-choice-ofqual-dec11",
+            "solid-fuel-heating-lung-decline-dec11",
+            "bereaved-families-state-deaths-oversight-dec11",
+            "foreign-prison-officers-visa-extension-dec11"
+        ],
+        "rightDigestSlugs": [
+            "cat-sized-crocodile-ancestor-idaho-dec11",
+            "ethel-caterham-oldest-person-dies-dec11",
+            "desmond-tutu-documentary-review-dec11",
+            "audrey-hepburn-rival-films-dec11"
+        ]
+    },
     "2026-12-10": {
         "dateStr": "Thursday December 10 2026",
-        "editionLabel": "2026年12月10日 (木) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年12月10日 (木) 号 【全12記事・アーカイブ】",
         "tagline": "特集：大西洋海流AMOC崩壊の存亡危機・伊とNASA初の月面居住施設契約・中国オープンAIのサイバー攻撃性能・スーダン破綻国家化への警鐘・データセンター投資と雇用効果",
         "topLeadSlug": "atlantic-current-amoc-collapse-threat-dec10",
         "subLeadSlugs": [

@@ -943,6 +943,10 @@ from batch61_articles_data import BATCH61_JUNIOR
 from batch62_articles_data import BATCH62_JUNIOR
 from batch63_articles_data import BATCH63_JUNIOR
 from batch64_articles_data import BATCH64_JUNIOR
+from batch65_articles_data import BATCH65_JUNIOR
+from batch66_articles_data import BATCH66_JUNIOR
+from batch67_articles_data import BATCH67_JUNIOR
+from batch68_articles_data import BATCH68_JUNIOR
 
 JUNIOR_ARTICLES.extend(JUNIOR_ARTICLES_BATCH2)
 JUNIOR_ARTICLES.extend(JUNIOR_ARTICLES_BATCH3)
@@ -1006,6 +1010,10 @@ JUNIOR_ARTICLES.extend(BATCH61_JUNIOR)
 JUNIOR_ARTICLES.extend(BATCH62_JUNIOR)
 JUNIOR_ARTICLES.extend(BATCH63_JUNIOR)
 JUNIOR_ARTICLES.extend(BATCH64_JUNIOR)
+JUNIOR_ARTICLES.extend(BATCH65_JUNIOR)
+JUNIOR_ARTICLES.extend(BATCH66_JUNIOR)
+JUNIOR_ARTICLES.extend(BATCH67_JUNIOR)
+JUNIOR_ARTICLES.extend(BATCH68_JUNIOR)
 
 _DATE_MAP = {
     "soai-reaction-nobel-chemistry": "2026-10-10",
