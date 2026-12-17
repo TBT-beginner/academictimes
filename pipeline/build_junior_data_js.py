@@ -78,9 +78,78 @@ MEDIA_KEY_MAP = {
 }
 
 EDITIONS_DATA = {
+    "2026-12-17": {
+        "dateStr": "Thursday December 17 2026",
+        "editionLabel": "2026年12月17日 (木) 号 【本日・最新・全12記事】",
+        "tagline": "特集：米中G20閉幕とAI安全規制の行方・欧州自然保護区の山火事リスク倍増・熱波とゼブラフィッシュの生殖危機・テスコのドローン宅配試験・英宅配大手エブリ詐欺捜査",
+        "topLeadSlug": "trump-xi-g20-ai-guardrails-dec17",
+        "subLeadSlugs": [
+            "europe-protected-areas-wildfire-dec17",
+            "zebrafish-climate-male-fertility-dec17",
+            "evri-fraud-investigation-drivers-dec17"
+        ],
+        "leftDispatches": [
+            "tesco-drone-grocery-delivery-dec17",
+            "musk-x-hate-speech-congress-dec17",
+            "fleming-england-south-africa-test-dec17",
+            "mels-drive-in-landmark-dec17"
+        ],
+        "rightDigestSlugs": [
+            "magicians-nephew-meryl-streep-aslan-dec17",
+            "fontaines-dc-dopamine-chamber-dec17",
+            "best-tv-2026-small-prophets-dec17",
+            "liverpool-bournemouth-carabao-cup-dec17"
+        ]
+    },
+    "2026-12-16": {
+        "dateStr": "Wednesday December 16 2026",
+        "editionLabel": "2026年12月16日 (水) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：英バーナム首相が銀行へのサイバー攻撃危機を警告・米4州がAI大手提訴・英食料供給網寸断への政府対策不在・英インフレ3.6%横ばい・ドーセットのジュラ紀化石保護",
+        "topLeadSlug": "uk-bank-cyber-warning-dec16",
+        "subLeadSlugs": [
+            "us-states-sue-ai-giants-dec16",
+            "uk-food-supply-disruption-warning-dec16",
+            "uk-un-report-sudan-war-dec16"
+        ],
+        "leftDispatches": [
+            "fca-compensation-scheme-cancelled-dec16",
+            "uk-inflation-holds-steady-dec16",
+            "uk-coastguard-chief-resigns-dec16",
+            "rare-jurassic-fossils-saved-dec16"
+        ],
+        "rightDigestSlugs": [
+            "box-office-rules-rewritten-dec16",
+            "anne-serre-novel-review-dec16",
+            "holiday-film-house-swap-dec16",
+            "twickenham-stadium-concerts-approval-dec16"
+        ]
+    },
+    "2026-12-15": {
+        "dateStr": "Tuesday December 15 2026",
+        "editionLabel": "2026年12月15日 (火) 号 【全12記事・アーカイブ】",
+        "tagline": "特集：欧州初の有人宇宙飛行計画へ・英バーナム氏のAI公共サービス10年計画・ミャンマー裁判と独の国際司法対立・英EV目標引き下げ巡る衝突・ブリストル大マイクロ資格初卒業式",
+        "topLeadSlug": "europe-independent-space-power-dec15",
+        "subLeadSlugs": [
+            "burnham-ai-public-services-dec15",
+            "myanmar-icj-germany-arms-dec15",
+            "scotland-opposes-ev-target-cut-dec15"
+        ],
+        "leftDispatches": [
+            "private-cannabis-prescriptions-uk-dec15",
+            "bristol-micro-qualification-graduates-dec15",
+            "kenya-political-gangs-tiktok-dec15",
+            "starwatch-venus-pre-dawn-dec15"
+        ],
+        "rightDigestSlugs": [
+            "no-great-christmas-films-dec15",
+            "mariah-carey-christmas-classic-dec15",
+            "patrick-cottrell-hermit-review-dec15",
+            "charli-xcx-best-albums-2026-dec15"
+        ]
+    },
     "2026-12-14": {
         "dateStr": "Monday December 14 2026",
-        "editionLabel": "2026年12月14日 (月) 号 【本日・最新・全12記事】",
+        "editionLabel": "2026年12月14日 (月) 号 【全12記事・アーカイブ】",
         "tagline": "特集：スーダン内戦の飢餓兵器化に英閣僚が非難・英中銀2か月連続利上げ見通し・Nvidia半導体輸出問題で米商務長官追及・アマゾン住民消防団の気候戦争・英企業連続サイバー攻撃",
         "topLeadSlug": "sudan-war-hunger-weapon-dec14",
         "subLeadSlugs": [
